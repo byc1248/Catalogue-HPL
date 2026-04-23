@@ -1,0 +1,524 @@
+[
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":"PC fixes et accessoires",
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":"6.1.1.  PC fixes",
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":" 90PF05Z1-M001A0",
+    "Marque":"ASUS",
+    "Description":"ASUS ExpertCenter P700 PM700SK 0R5330002X - SFF - Copilot+ PC - Ryzen AI 5 330 2 GHz - 16 Go - SSD 512 Go",
+    "Prix public € HT":980.0,
+    "% de remise":0.2020408163,
+    "Prix remisé HT":784,
+    "Prix remisé TTC":"=F5*1.2"
+  },
+  {
+    "Nom du Produit ":"6.1.2. Accessoires et options ",
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":"822M9UT#ABB",
+    "Marque":"HP",
+    "Description":"HP 105 - Souris - droitiers et gauchers - optique - 3 boutons - filaire - USB-A - noir",
+    "Prix public € HT":15.0,
+    "% de remise":0.4333333333,
+    "Prix remisé HT":8.5,
+    "Prix remisé TTC":"=F7*1.2"
+  },
+  {
+    "Nom du Produit ":"003083",
+    "Marque":"MOBILIS",
+    "Description":"Mobilis THE ONE Essential - sacoche pour ordinateur portable - chargement par le haut",
+    "Prix public € HT":12.0,
+    "% de remise":0.3333333333,
+    "Prix remisé HT":8,
+    "Prix remisé TTC":"=F8*1.2"
+  },
+  {
+    "Nom du Produit ":" 90XB08CN-BDS010",
+    "Marque":"ASUS",
+    "Description":"ASUS DC300 - station d'accueil - USB-C - HDMI, DP, USB-C - 1GbE",
+    "Prix public € HT":250.0,
+    "% de remise":0.324,
+    "Prix remisé HT":169,
+    "Prix remisé TTC":"=F9*1.2"
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":"extension de garantie :",
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":"nous consulter",
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":"Extension de garantie",
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":"nous consulter",
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":"PC portables et accessoires",
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":"6.2.1. PC portables - usages enseignants",
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":"90NB15A1-M00BS0",
+    "Marque":null,
+    "Description":"ASUS Vivobook 16 X1607CA-PRO-DICMB185X - 16\" - Intel Core Ultra 5 - 225H - 16 Go RAM - 512 Go SSD - Français",
+    "Prix public € HT":950.0,
+    "% de remise":0.2118245614,
+    "Prix remisé HT":750,
+    "Prix remisé TTC":"=F14*1.2"
+  },
+  {
+    "Nom du Produit ":"6.2.2. Accessoires et options",
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":"X6W31AA#ABB",
+    "Marque":"HP",
+    "Description":"HP 200 - Souris - droitiers et gauchers - optique - sans fil - 2.4 GHz - récepteur sans fil USB",
+    "Prix public € HT":25.0,
+    "% de remise":0.44,
+    "Prix remisé HT":14,
+    "Prix remisé TTC":"=F16*1.2"
+  },
+  {
+    "Nom du Produit ":"003083",
+    "Marque":"MOBILIS",
+    "Description":"Mobilis THE ONE Essential - sacoche pour ordinateur portable - chargement par le haut",
+    "Prix public € HT":12.0,
+    "% de remise":0.3333333333,
+    "Prix remisé HT":8,
+    "Prix remisé TTC":"=F17*1.2"
+  },
+  {
+    "Nom du Produit ":" 90XB0820-BDS000",
+    "Marque":"ASUS",
+    "Description":"ASUS Mini Dock - station d'accueil - USB-C - HDMI",
+    "Prix public € HT":150.0,
+    "% de remise":0.4333333333,
+    "Prix remisé HT":85,
+    "Prix remisé TTC":"=F18*1.2"
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":"extension de garantie :",
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":"nous consulter",
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":"Extension de garantie",
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":"nous consulter",
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":"Tablettes et accessoires",
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":"6.3.2. Tablettes",
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":"SM-X230NZAREUB",
+    "Marque":"SAMSUNG",
+    "Description":"Samsung Galaxy Tab A11+ 6Go_128Go Wifi GRAY",
+    "Prix public € HT":380.0,
+    "% de remise":0.4,
+    "Prix remisé HT":228,
+    "Prix remisé TTC":"=F23*1.2"
+  },
+  {
+    "Nom du Produit ":"DY-RC5491",
+    "Marque":"DLH",
+    "Description":"Coque de protection renforcée, support intégré, bandoulière et dragonne rotative",
+    "Prix public € HT":25.59,
+    "% de remise":0.2966002345,
+    "Prix remisé HT":18,
+    "Prix remisé TTC":"=F24*1.2"
+  },
+  {
+    "Nom du Produit ":"6.3.2. Accessoires et options",
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":"062016",
+    "Marque":"MOBILIS",
+    "Description":"Coque de protection ultra renforcée avec dos transparent et coins amortissants, compatible clavier avec emplacement stylet",
+    "Prix public € HT":40.0,
+    "% de remise":0.325,
+    "Prix remisé HT":27,
+    "Prix remisé TTC":"=F26*1.2"
+  },
+  {
+    "Nom du Produit ":"001090",
+    "Marque":"MOBILIS",
+    "Description":"Stylet actif universel pour tablette ",
+    "Prix public € HT":69.0,
+    "% de remise":0.347826087,
+    "Prix remisé HT":45,
+    "Prix remisé TTC":"=F27*1.2"
+  },
+  {
+    "Nom du Produit ":"001284",
+    "Marque":"MOBILIS",
+    "Description":"Clavier bluetooth universel français pour tablette",
+    "Prix public € HT":35.0,
+    "% de remise":0.3428571429,
+    "Prix remisé HT":23,
+    "Prix remisé TTC":"=F28*1.2"
+  },
+  {
+    "Nom du Produit ":" EP-T4511XWEGEU",
+    "Marque":"SAMSUNG",
+    "Description":"Samsung Chargeur Secteur 45W Type C, GaN (avec câble 45W, 1,8M) Blanc ",
+    "Prix public € HT":60.0,
+    "% de remise":0.4,
+    "Prix remisé HT":36,
+    "Prix remisé TTC":"=F29*1.2"
+  },
+  {
+    "Nom du Produit ":"5PUSBCDKS-EU",
+    "Marque":"Compulocks",
+    "Description":"Station de charge - 5 connecteurs USBC - prise EU station de charge - 5 x USB-C, 5 x USB Type A 4 pin - 150 Watt",
+    "Prix public € HT":290.0,
+    "% de remise":0.3448275862,
+    "Prix remisé HT":190,
+    "Prix remisé TTC":"=F30*1.2"
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  },
+  {
+    "Nom du Produit ":null,
+    "Marque":null,
+    "Description":null,
+    "Prix public € HT":null,
+    "% de remise":null,
+    "Prix remisé HT":null,
+    "Prix remisé TTC":null
+  }
+]
